@@ -10,6 +10,10 @@ a {
 	color: #0054dd;
 	text-decoration: none;
 }
+a:hover,
+a:focus-visible {
+	text-decoration: underline;
+}
 a,
 b,
 strong,
@@ -28,14 +32,14 @@ code {
 footer {
     text-align: center;
     padding: 7em 0 4em;
-    color: #999;
+    color: #595959;
     font-size: 12px;
     line-height: 20px;
 }
 footer a {
 	display: inline-block;
 	margin: 0 1em;
-	color: #999;
+	color: #595959;
 }
 input {
 	display: block;
